@@ -1,0 +1,5 @@
+function freq()
+  println("Enter a line of text")
+  s=readline()
+  word=Dict{char,Int}()
+  for c in lowercase(s)
